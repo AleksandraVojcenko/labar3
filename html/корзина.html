@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина</title>
+	 <link rel="stylesheet" href="../styles/reset.css"> 
+    <link rel="stylesheet" href="../styles/normalize.css">
+	<link rel="stylesheet" href="../styles/styles4.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="flex-nav-container">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="акции.html">Акции</a></li>
+                <li><a href="онас.html">О нас</a></li>
+                <li><a href="товары">Товары</a></li>
+                <li><a href="корзина.html">Корзина</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main class="container">
+    <div class="product" data-price="769">
+        <img src="../img/6.jpg" alt="Товар 1">
+        <div class="product-info">
+            <h4>Масло ритуальное парфюмированное</h4>
+        </div>
+        <div class="controls">
+            <button class="decrease">-</button>
+            <span class="count">1</span>
+            <button class="increase">+</button>
+            <span>&nbsp;769₽&nbsp;</span>
+            <button class="remove" title="Удалить товар">🗑️</button>
+        </div>
+    </div>
+
+    <div class="product" data-price="5000">
+        <img src="../img/7.jpg" alt="Товар 2">
+        <div class="product-info">
+            <h4>Очень волшебные камни</h4>
+        </div>
+        <div class="controls">
+            <button class="decrease">-</button>
+            <span class="count">2</span>
+            <button class="increase">+</button>
+            <span>&nbsp;5000₽&nbsp;</span>
+            <button class="remove" title="Удалить товар">🗑️</button>
+        </div>
+    </div>
+
+    <div class="product" data-price="17000">
+        <img src="../img/8.jpg" alt="Товар 3">
+        <div class="product-info">
+           <h4>Красивая штука</h4>
+       </div>
+       <div class="controls">
+           <button class="decrease">-</button>
+           <span class="count">2</span>
+           <button class="increase">+</button>
+           <span>&nbsp;17000₽&nbsp;</span>
+           <button class="remove" title="Удалить товар">🗑️</button>
+       </div>
+   </div>
+
+   <!-- Общая сумма -->
+   <div class="total">Итого к оплате: <span id="totalAmount">44769₽&nbsp;</span>
+	    <a href="успех.html" class="pay-button" style="margin-top: 20px;">Оплатить</a> 
+	</div> 
+
+</main>
+
+   <footer>
+       <div class="flex-footer-container">
+           <p>Наш телеграмм</p>
+       </div>
+   </footer>
+
+<script>
+// Функция для обновления общей суммы
+function updateTotal() {
+    let total = 0;
+    const products = document.querySelectorAll('.product');
+    
+    products.forEach(product => {
+        const count = parseInt(product.querySelector('.count').textContent);
+        const price = parseInt(product.dataset.price);
+        
+        total += count * price; // Считаем общую сумму
+    });
+    
+    document.getElementById('totalAmount').textContent = total + '₽'; // Обновляем отображение суммы
+}
+
+// Обработчики событий для кнопок увеличения и уменьшения
+document.querySelectorAll('.increase').forEach(button => {
+    button.addEventListener('click', () => {
+        const product = button.closest('.product');
+        const countElement = product.querySelector('.count');
+        
+        let count = parseInt(countElement.textContent);
+        countElement.textContent = count + 1; // Увеличиваем счетчик
+        updateTotal(); // Обновляем общую сумму
+    });
+});
+
+document.querySelectorAll('.decrease').forEach(button => {
+    button.addEventListener('click', () => {
+       const product = button.closest('.product');
+       const countElement = product.querySelector('.count');
+       
+       let count = parseInt(countElement.textContent);
+       
+       if (count > 1) { // Уменьшаем счетчик только если он больше 1
+           countElement.textContent = count - 1; // Уменьшаем счетчик
+           updateTotal(); // Обновляем общую сумму
+       }
+   });
+});
+
+// Обработчик события для удаления товара
+document.querySelectorAll('.remove').forEach(button => {
+    button.addEventListener('click', () => {
+       const product = button.closest('.product');
+       
+       product.remove(); // Удаляем товар из корзины
+       updateTotal(); // Обновляем общую сумму
+   });
+});
+
+// Обработчик события для кнопки "Оплатить"
+document.querySelector('.pay-button').addEventListener('click', () => {
+   const totalAmount = document.getElementById('totalAmount').textContent || '0₽';
+   alert(`Сумма к оплате составляет ${totalAmount}`); // Выводим сумму к оплате
+});
+
+// Инициализация общей суммы при загрузке страницы
+updateTotal();
+</script>
+</body>
+</html>

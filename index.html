@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link rel="stylesheet" href="../styles/reset.css"> 
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/normalize.css">
+</head> 
+<body> 
+<header>
+    <nav>
+        <div class="flex-nav-container">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="акции.html">Акции</a></li>
+              <li><a href="онас.html">О нас</a></li>
+                <li><a href="товары">Товары</a></li>
+                <li><a href="корзина.html">Корзина</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+    <div class="image-container">
+        <div class="flex-image-container">
+            <img src="../img/12.jpg" alt="картинка">
+            <div class="overlay-text" > 
+              <p>Уникальные магические товары</p>
+              <p>&nbsp;для практикующих ведьм&nbsp;</p>
+              <p>и любителей магии</p>
+
+              <button class="button" id="viewProductsButton">Посмотреть товары</button>              
+            </div> 
+        </div>
+    </div>
+
+    <h2>Акции</h2> 
+    
+    <div class="plashka2"> 
+        <div class="flex-plashka-container">
+            <img src="../img/2.jpg" alt="масло" class="image-inside">
+            
+            <div class="text-column">
+                <h3>Масло ритуальное парфюмированное</h3>
+                <h4>&nbsp;</h4>
+                <h4>&nbsp;</h4>
+                <h4>С экстрактом розы и размарина.</h4>
+                <p>&nbsp;</p>
+                <h4>Используйте это ритуальное масло для создания атмосферы на своих практиках:</h4>
+                <h4>Добавьте несколько капель в аромалампу, используйте для массажа или добавьте в ванну.</h4>
+                <h3>&nbsp;</h3>
+                <h3>769₽</h3>
+
+                <div class="button-container">
+                    <button class="button" id="counterButton"> + 0 - </button>
+
+                    <button class="button" id="addToCartButton">Добавить в корзину</button>
+                </div>
+
+            </div>
+        </div>
+    </div>   
+
+   <script>
+      document.addEventListener('DOMContentLoaded', () => { //выполняться только после полной загрузки HTML-документа
+          let count = 0;
+
+          const counterButton = document.getElementById('counterButton');
+          const addToCartButton = document.getElementById('addToCartButton');
+          const viewProductsButton = document.getElementById('viewProductsButton');//получаем ссылки на кнопки по их идентификаторам, чтобы позже можно было добавлять обработчики событий.
+
+          counterButton.addEventListener('click', () => {
+              count++;
+              counterButton.textContent = '+ ' + count + ' -';//считает и обновляет счетчик
+              toggleActive(counterButton); // менянькается цвет
+          });
+
+          addToCartButton.addEventListener('click', () => {
+              alert('Товар добавлен в корзину!');//говорит дураку, что товар в корзине
+              toggleActive(addToCartButton); // менянькается цвет
+          });
+
+          viewProductsButton.addEventListener('click', () => {
+              alert('Переход к товарам!');//говорит дураку, что переходит к товарам
+              toggleActive(viewProductsButton); // цвет менянькается
+          });
+
+          function toggleActive(button) {
+              button.classList.toggle('active'); // Переключаем класс active
+              setTimeout(() => {
+                  button.classList.remove('active'); // Убираем класс через 300 мс
+              }, 300);
+          }
+      });
+   </script>
+
+ 
+   <footer>
+       <div class="flex-footer-container">
+           <p>Наш телеграмм</p>
+       </div>
+   </footer> 
+
+</body>
+
+</html>

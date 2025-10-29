@@ -1,0 +1,169 @@
+@charset "utf-8"; 
+body {
+    margin: 0; 
+    padding: 0; 
+    background: #699ABA; 
+}
+
+nav {
+    background-color: #FFFFFF; 
+    height: 106px;
+    font-family: "Bahnschrift SemiBold", sans-serif;
+}
+
+.flex-nav-container {
+    display: grid; /* размещение навигации */
+    place-items: center; /* Центрирует по горизонтали и вертикали */
+    height: 100%; /* Занимает всю высоту родительского элемента */
+}
+
+nav ul {
+    list-style-type: none; 
+    padding: 0; 
+    margin: 0; 
+    display: grid; /* размещение списка */
+    grid-auto-flow: column; /* размещает элементы в строку */
+    gap: 30px; /* Промежуток между элементами списка */
+}
+
+nav ul li a {
+    text-decoration: none; /*штучки возле списка*/
+    color: #000; 
+    font-weight: bold;
+    font-size: 1.5rem; 
+}
+
+nav ul li a:hover {
+    color: #78C6F9; 
+}
+
+header {
+    text-align: center; 
+}
+
+.plashka2 {
+    width: calc(100% - 60px); /* Ширина плашки с учетом отступов (60px) с обеих сторон */
+    max-width: 1360px; /* Ограничивает ширину плашки */
+    height: auto; /* автоматически подстраивается под содержимое плашки */
+    background-color: #FFFFFF;
+    margin-top: 75px; 
+    margin-bottom:75px; 
+    border-radius:37px;
+	margin-left: 5%;
+	margin-right:5%;
+}
+
+.grid-container {
+    display: grid; /* размещение элементов в контейнере */
+    gap: 20px; /* Промежуток между элементами сетки */
+}
+
+.flex-plashka-container {
+    display: grid; /* Используем грид для размещения элементов */
+    grid-template-columns: auto 1fr; /* Первая колонка для изображения, вторая для текста */
+    align-items: center; /* Центрирует элементы по вертикали */
+    gap: 20px; /* Промежуток между изображением и текстом */
+	
+}
+
+.image-inside {
+	width: auto; 
+	height:330px; /* Высота изображения равна высоте контейнера */
+	border-radius: 37px; 
+}
+
+.text-column {
+	padding-left: 20px; 
+	padding-right: 20px;
+	margin-top: 20px;
+}
+
+.button-container {
+	display:grid; /* для размещения элементов в контейнере по сетке */
+	grid-template-columns: repeat(2, auto); /* Две колонки для кнопок */
+	justify-content:flex-start;/*все дочерние элементы будут выровнены по началу контейнера*/
+	gap: 10px; /* Промежуток между кнопками */
+	margin-top: 25px;
+	margin-bottom: 25px;
+}
+
+.button {
+   background-color:#08324D; 
+   color:white; 
+   border-radius:42px; 
+   border:none; 
+   cursor:pointer; /* Изменяет курсор на указатель при наведении на кнопку */
+   font-size:1.2rem; 
+   display:grid ; /* Заменено на grid для кнопок */
+   place-items:center ; /* Центрирует текст внутри кнопки */
+   font-family:"Bahnschrift SemiBold", sans-serif;
+   padding-left:15px ; 
+   padding-right:15px ;  
+   padding-bottom: 10px;
+   padding-top: 10px;
+}
+
+.button:hover {
+   background-color:#78C6F9; 
+}
+   
+.button.active {
+	background-color:#1A6CA0 ; 
+	color:#fff ; 
+}
+        
+h2 {
+	font-size: 2.5vw ; 
+	margin-top: 81px ; /*внутр отступ*/
+	margin-bottom: 81px ; 
+	color:#FFFFFF ; 
+	text-align:center ; 
+	font-family:"Bahnschrift SemiBold", sans-serif ;
+}
+
+h3 {
+	font-family:'BonaNova Regular'; 
+	font-weight:bold;
+	font-size:2vw ; 
+	color:#000000 ;	
+}
+
+h4 {
+	font-family:'BonaNova Regular'; 
+	font-size:1.2vw ; 
+	color:#000000 ;	
+}
+
+footer {
+	background-color:#FFFFFF ; 
+	padding-top:20px ; /* Увеличен верхний отступ у футера */ 
+	padding-bottom:20px ; /* Увеличен нижний отступ у футера */ 
+	font-family:"Bahnschrift SemiBold", sans-serif ;
+	font-size :1.5rem ;   
+}
+
+.flex-footer-container {
+	display:grid ; /* для размещения элементов в футере*/
+	padding-left:200px ;
+	height:auto ; /* Высота автоматически подстраивается под содержимое*/
+}
+
+/* Мобильные стили - применяются для экранов шириной до 768 пикселей*/
+@media (max-width:768px) { 
+	nav ul { 
+		grid-auto-flow: row ; /* Элементы располагаются в столбик на телефонах */
+		align-items:center ; /* Центрирование элементов по вертикали */
+		margin-bottom:10px ;
+	}
+	h2 { 
+		font-size:3vw ; /* Увеличиваем размер заголовка на звонилках */
+		margin-top:40px ;
+		margin-bottom:40px ;
+	}
+	h3 { 
+		font-size:2.5vw ;  /* Увеличиваем размер заголовка на звонилках */
+	}
+	h4 { 
+		font-size:1.5vw ;  /* Увеличиваем размер заголовка на звонилках */
+	}
+}

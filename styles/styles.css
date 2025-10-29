@@ -1,0 +1,226 @@
+@charset "utf-8";
+/* CSS Document */
+
+         body {
+            margin: 0;/* Убирает стандартные отступы по краям страницы */
+            padding: 0;/* Убирает внутренние отступы */
+            background: #699ABA;
+        }
+
+        nav {
+            background-color: #FFFFFF;
+            height: 106px;
+            font-family: "Bahnschrift SemiBold", sans-serif;
+        }
+
+        .flex-nav-container {
+            display: flex;/*позволяет использовать свойства флексбокса для управления расположением дочерних элементов */
+            justify-content: center; /* Центрирование элементов по горизонтали */
+            align-items: center; /* Центрирование элементов по вертикали */
+            height: 100%; /* Занимает всю высоту родительского элемента */
+        }
+
+        nav ul {
+            list-style-type: none; /* Убирает маркеры списка */
+            padding: 0;
+            margin: 0;
+            display: flex; /* Делаем список тоже флекс-контейнером для горизонтального расположения пунктов меню */
+        }
+
+        nav ul li {
+            margin: 0 15px; /* Отступы между элементами списка */
+        }
+
+        nav ul li a {
+            text-decoration: none;/* Убирает подчеркивание у ссылок */
+            color: #000;
+            font-weight: bold;
+            font-size: 1.5rem; 
+        }
+
+        nav ul li a:hover {
+            color: #78C6F9;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        .image-container {
+            position: relative;/* Позволяет использовать абсолютное позиционирование для вложенных элементов */
+            width: 100%;/* Задает ширину контейнера изображения на всю доступную ширину родителя */
+            height: auto; /* Высота автоматически подстраивается под содержимое */
+			align-content: center;
+        }
+
+        img {
+            width: 100%; 
+            height: auto; 
+            display: block; /* Убирает пробелы под изображением (по умолчанию inline) */
+        }
+
+        .overlay-text {
+            position: absolute; /* Позволяет позиционировать текст поверх изображения */
+            top: 50%;/* Центрирует текст по вертикали относительно контейнера изображения */ 
+            left: 50%; /* Центрирует текст по горизонтали относительно контейнера изображения */
+            transform: translate(-50%, -50%); /* Сдвигает текст на половину его ширины и высоты для центрирования */
+            color: white; 
+            font-size: 3vw; /* размер шрифта в зависимости от ширины окна (viewport width) */
+			align: center;
+        }
+
+        .overlay-text p {
+            margin-bottom: 15px; /* Установите нужное значение отступа */
+			text-align: center;
+			
+        }
+	
+
+        .plashka2 {
+            width: calc(100% - 60px); /* Задает ширину плашки с учетом отступов (60px) с обеих сторон */
+            max-width: 1360px; /* Ограничивает максимальную ширину плашки  */
+            height: auto; /*  автоматически подстраивается под содержимое плашки */
+            background-color: #FFFFFF;
+            margin-top: 75px; /*  отступ между заголовком и плашкой  */
+            margin-bottom: 150px; /* Отступ  между заголовком и плашкой */
+            border-radius: 37px;
+        }
+
+        .flex-plashka-container {
+			
+            display:flex ;/*позволяет использовать свойства флексбокса для управления расположением дочерних элементов */
+            align-items : stretch ; /* Выравнивание по высоте для одинаковой высоты изображения и плашки */
+	        align-items : flex-start ; /* Выравнивание по верхнему краю */
+	        gap : 20px ; /* Промежуток между изображением и текстом */
+			justify-content: center; /* Центрирование элементов по горизонтали */
+		
+			
+			
+        }
+
+        .image-inside {
+            width: auto; 
+	        height:330px; /* высота изображения равна высоте контейнера */
+	        border-radius: 37px; 
+        }
+
+        .text-column {
+	        padding-left: 20px; 
+	        padding-right: 20px;
+			margin-top: 20px;
+	    }
+
+	    h2 {
+           font-size: 2.5rem; 
+           margin-top: 81px; 
+           margin-bottom: 20px; /*  отступ снизу для заголовка */
+           color: #FFFFFF; 
+           text-align: center; 
+	    }
+
+	    h3 {
+           font-family:'Bona Nova SC';
+           font-weight:bold;
+           font-size:2rem; 
+           color:#000000;	
+	    }
+
+	    h4 {
+           font-family:'BonaNova Regular';
+           font-size:1.2rem; 
+           color:#000000;	
+	    }
+
+	    .button-container {
+        margin-top: 25px;
+		margin-bottom: 25px;
+		margin-left: auto;
+        display:flex;/*позволяет использовать свойства флексбокса для управления расположением дочерних элементов */
+        justify-content:flex-start;/*все дочерние элементы будут выровнены по началу контейнера.*/ 
+        flex-wrap: wrap; /* переноситься на следующую строку при необходимости */
+	    }
+
+	    .button {
+           background-color:#08324D;
+           color:white;
+           border-radius:42px;
+           border:none;/*Убирает рамку вокруг кнопки.*/
+           cursor:pointer; /*меняет мышку на руку*/
+           font-size:1.2rem;
+           display:flex; /*позволяет использовать свойства флексбокса для управления расположением дочерних элементов внутри кнопки.*/
+           align-items:center; 
+           justify-content:center;/*Центрирует дочерние элементы (текст) по вертикали внутри кнопки.*/ 
+           font-family:"Bahnschrift SemiBold", sans-serif;
+           padding-left:15px; 
+           padding-right:15px;  
+           padding-bottom: 10px;
+           padding-top: 10px;
+		   margin-left: 10px;/*внешний отступ */
+	    }
+
+	    .button:hover {
+           background-color:#78C6F9; 
+	    }
+       
+	    .button.active {
+	        background-color:#1A6CA0; 
+	        color:#fff; 
+	    }	
+		.viewProductsButton{
+		align: center;
+}
+
+	    footer {
+	        background-color:#FFFFFF;
+	        padding-top:20px; /* Увеличен верхний отступ */
+	        padding-bottom:20px; /* Увеличен нижний отступ */
+	        font-family:"Bahnschrift SemiBold", sans-serif;
+		    font-size :1.5rem ;   
+	    }
+
+	    .flex-footer-container {
+	        display:flex ;
+	       	padding-left: 200px;
+	        height:auto ; /* Высота автоматически подстраивается под содержимое */
+	    }
+
+	    .flex-image-container {
+	         display:flex ;
+	         flex-direction : column ; /* Вертикальное выравнивание элементов */
+	         align-items : center ; /* Центрирование по горизонтали */
+	         justify-content : center ; /* Центрирование по вертикали */
+	         position : relative ; /* Для overlay */
+	    }
+		
+		@media (max-width:768px) { /* Применяется для экранов шириной до 768 пикселей*/
+		    nav ul {
+			    flex-direction : column ;/* Меняет направление списка на вертикальное*/ 
+			    align-items:center ; 
+			    margin-bottom :10px ; 
+		    }
+
+		    nav ul li {
+			    margin-bottom :10px ; 
+		    }
+		    
+		    .text-column {
+		        padding-left :10px ;  
+		        padding-right :10px ;  
+		    }
+		    
+		    h2 {
+		        font-size :3rem ;  
+		        margin-top :40px ;  
+		        margin-bottom :40px ;  
+		    }
+		    
+		    h3 {
+		        font-size :2rem ;   
+		    }
+		    
+		    h4 {
+		        font-size :1.5rem ;  
+		    }
+
+		  
+		}

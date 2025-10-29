@@ -1,0 +1,134 @@
+@charset "utf-8";
+/* CSS Document */
+ body {
+            margin: 0;
+            padding: 0;
+            background: #699ABA;
+        }
+
+        nav {
+            background-color: #FFFFFF;
+            height: 106px;
+            font-family: "Bahnschrift SemiBold", sans-serif;
+        }
+
+        .flex-nav-container {
+            display: flex;
+            justify-content: center; /* Центрирование элементов по горизонтали */
+            align-items: center; /* Центрирование элементов по вертикали */
+            height: 100%; /* Занимает всю высоту родительского элемента */
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex; /* Делаем список тоже флекс-контейнером */
+        }
+
+        nav ul li {
+            margin: 0 15px; /* Отступы между элементами списка */
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            font-size: 1.5rem; 
+        }
+
+        nav ul li a:hover {
+            color: #78C6F9;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        .image-container {
+            position: relative;
+            width: 100%; 
+            height: auto; 
+            max-height: 858px; 
+        }
+
+        img {
+            width: 100%; 
+            height: auto; 
+            display: block; 
+			 max-height: 858px;
+        }
+
+        .overlay-text {
+            position: absolute; 
+            top: 50%; 
+            left: 50%; 
+            transform: translate(-50%, -50%); 
+            color: white; 
+            font-size: 1.7vw; 
+            font-family: 'BonaNova Regular';
+            line-height: 2.5; 
+        }
+
+        h2 {
+            font-size: 2.5vw; 
+            margin-top: 81px; 
+            margin-bottom: 81px; 
+            color:#FFFFFF; 
+            text-align:center; 
+        }
+
+        h3 {
+            font-family: 'BonaNova Regular';
+            font-weight: bold;
+            font-size: 2vw; 
+            color:#000000;	
+        }
+
+        h4 {
+            font-family:'BonaNova Regular';
+            font-size: 1.2vw; 
+            color:#000000;	
+        }
+
+       
+		footer {
+	        background-color:#FFFFFF;
+	        padding-top:20px; /* Увеличен верхний отступ */
+	        padding-bottom:20px; /* Увеличен нижний отступ */
+	        font-family:"Bahnschrift SemiBold", sans-serif;
+	 		font-size :1.5rem ;   
+		    
+	    }
+
+	    .flex-footer-container {
+	        display:flex ;
+	       	padding-left: 200px;
+	        height:auto ; /* Высота автоматически подстраивается под содержимое */
+	    }
+
+		@media (max-width:768px) {
+			nav ul {
+				flex-direction:column; 
+				align-items:center; 
+				margin-bottom:10px ; 
+			}
+
+			nav ul li {
+				margin-bottom:10px ; /* Отступ между элементами */
+			}
+
+			h2 {
+				font-size:3vw ;  /*Увеличиваем размер заголовка на звонилках*/
+				margin-top:40px ;
+				margin-bottom:40px ;
+			}
+			
+			h3 {
+				font-size:2.5vw ;  /*Увеличиваем размер заголовка на звонилках*/
+			}
+			
+			h4 {
+				font-size:1.5vw ;  /*Увеличиваем размер заголовка на звонилках*/
+			}
+		}

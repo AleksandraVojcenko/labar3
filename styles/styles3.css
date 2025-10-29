@@ -1,0 +1,199 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+    margin: 0; 
+    padding: 0;
+    background: #699ABA; 
+}
+
+/* Стили для навигации */
+.navbar {
+    background-color: #FFFFFF; 
+    font-family: "Bahnschrift SemiBold", sans-serif;
+}
+
+.navbar-nav {
+    list-style-type: none; 
+    padding: 0; 
+    margin: 0; 
+    display: flex; 
+}
+
+.navbar-nav li {
+    margin: 0 15px; 
+}
+
+.navbar-nav li a {
+    text-decoration: none; 
+    color: #000; 
+    font-weight: bold; 
+    font-size: 1.5rem; 
+}
+
+.navbar-nav li a:hover {
+    color: #78C6F9; 
+}
+
+h2 {
+   font-size: 2.2rem; 
+   margin-top: 20px; 
+   margin-bottom: 20px; 
+   color: #FFFFFF; 
+   text-align: center;
+   font-family: "Bahnschrift SemiBold", sans-serif;
+}
+
+h3 {
+   font-family:"Bahnschrift SemiBold", sans-serif;
+   font-size:1.5rem; 
+   color:#000000;
+	color: #FFFFFF; 
+   text-align: center;
+}
+
+/* Стили для карточек  */
+.plashka2 {
+    width: calc(100% - 60px); /* Задает ширину плашки с учетом отступов (60px) с обеих сторон */
+    max-width: 1360px; /* Ограничивает максимальную ширину плашки */
+    height: auto; /* автоматически подстраивается под содержимое плашки */
+    background-color: #FFFFFF; 
+    margin-top: 75px;
+    margin-bottom: 150px; 
+    border-radius: 37px; 
+    /*overflow: hidden;  Скрывает переполнение, если изображение выходит за пределы */
+}
+
+.image-inside {
+            width: auto; 
+	        height:330px; /* высота изображения равна высоте контейнера */
+	        border-radius: 37px;
+			margin-right: 300px;
+        }
+
+        .text-column {
+	        padding-left:1px; 
+	        padding-right: 100px;
+			margin-top: 20px;
+			text-align: left;
+	    }
+h4 {
+   font-family:'BonaNova Regular';
+   font-size:1.2rem; 
+   color:#000000;	
+}
+.card-img-left {
+    width: 150px; /* Ширина изображения */
+    height: auto; 
+    border-radius: 20px; /* Закругление верхнего левого угла */
+    
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column; /* Вертикальное выравнивание текста */
+    justify-content: space-between; /* Распределение текста по вертикали */
+}
+/* Кнопки */
+.button-container {
+   margin-top: 25px;
+   margin-bottom: 25px;
+   display:flex; /* Использует свойства флексбокса для управления расположением дочерних элементов */
+   justify-content:flex-start; /* Выровнены по началу контейнера */ 
+}
+
+/* Настройки кнопок */
+.btn {
+   border-radius: 42px; 
+   font-family: "Bahnschrift SemiBold", sans-serif;
+   padding-left: 15px; 
+   padding-right: 15px;  
+   padding-bottom: 10px;
+   padding-top: 10px;
+	margin-right: 100px;
+}
+
+.btn-primary {
+   background-color: #08324D; /* для кнопки посмотреть товары */
+   color: white; 
+   border: none; /* Убирает рамку вокруг кнопки */
+}
+
+.btn-outline-secondary {
+   background-color: transparent; /* Фон никакой */
+   color: #000; 
+   border: 2px solid #08324D; /* Цвет рамки */
+}
+
+.btn-success {
+    background-color: #08324D; 
+    color: white; 
+    border-radius: 42px; 
+    border: none; /* Убирает рамку вокруг кнопки */
+    cursor: pointer; /* Меняет курсор на указатель */
+    padding-left: 15px; 
+    padding-right: 15px;  
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.btn-success:hover {
+    background-color: #78C6F9; /* Цвет при наведении для кнопки "Добавить в корзину" */
+}
+
+.button {
+    background-color: #08324D; /* Цвет фона кнопки */
+    color: white; /* Цвет текста */
+    border-radius: 42px; /* Закругление углов */
+    border: none; /* Убирает рамку вокруг кнопки */
+    cursor: pointer; /* Меняет курсор на указатель */
+    font-size: 1.2rem; /* Размер шрифта */
+    display: flex; /* Использует свойства флексбокса для управления расположением дочерних элементов внутри кнопки */
+    align-items: center; 
+    justify-content: center; /* Центрирует дочерние элементы (текст) по вертикали и горизонтали внутри кнопки */ 
+    padding-left: 15px; 
+    padding-right: 15px;  
+    padding-bottom: 10px;
+    padding-top: 10px;
+	
+}
+
+.button:hover {
+    background-color: #78C6F9; /* Цвет при наведении */
+}
+
+.button.active {
+    background-color: #1A6CA0; /* Цвет активной кнопки */
+    color: #fff; 
+}
+/* Подвал */
+footer {
+   background-color:#FFFFFF;
+   padding-top:20px; /* Увеличен верхний отступ */
+   padding-bottom:20px; /* Увеличен нижний отступ */
+   font-family:"Bahnschrift SemiBold", sans-serif;
+   font-size :1.5rem ;   
+}
+
+/* Адаптивные стили для мобильных устройств */
+@media (max-width:768px) { 
+    nav ul {
+        flex-direction : column ;/* Меняет направление списка на вертикальное*/ 
+        align-items:center ; 
+        margin-bottom :10px ; 
+    }
+
+    nav ul li {
+        margin-bottom :10px ; 
+    }
+    
+    h2 {
+        font-size :3rem ;  
+        margin-top :40px ;  
+        margin-bottom :40px ;  
+    }
+    
+    h4 {
+        font-size :1.5rem ;  
+    }
+}

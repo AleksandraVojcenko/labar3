@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акции</title>
+    <link rel="stylesheet" href="../styles/reset.css"> 
+    <link rel="stylesheet" href="../styles/normalize.css">
+    <link rel="stylesheet" href="../styles/styles1.css">
+</head>
+<body>
+<header>
+    <nav>
+        <div class="flex-nav-container">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="акции.html">Акции</a></li>
+                <li><a href="онас.html">О нас</a></li>
+                <li><a href="товары">Товары</a></li>
+                <li><a href="корзина.html">Корзина</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main> 
+    <h2>Самый выгодный товар</h2>  
+    <div class="plashka2"> 
+        <div class="flex-plashka-container">
+            <img src="../img/2.jpg" alt="масло" class="image-inside">
+            
+            <div class="text-column">
+                <h3>Масло ритуальное парфюмированное</h3>
+                <h4>&nbsp;</h4>
+                <h4>&nbsp;</h4>
+                <h4>С экстрактом розы и размарина.</h4>
+                <p>&nbsp;</p>
+                <h4>Используйте это ритуальное масло для создания атмосферы на своих практиках:</h4>
+                <h4>Добавьте несколько капель в аромалампу, используйте для массажа или добавьте в ванну.</h4>
+                <h3>&nbsp;</h3>
+                <h3>769₽</h3>
+
+                <div class="button-container">
+                    <button class="button" id="counterButton1"> + 0 - </button>
+                    <button class="button" id="addToCartButton1">Добавить в корзину</button>
+                </div>
+
+            </div>
+        </div>
+    </div>   
+
+    <h2>Наши акции</h2> 
+
+    <div class="plashka2">
+        <div class="flex-plashka-container">
+            <img src="../img/3.jpg" alt="свечи" class="image-inside">
+            <div class="text-column">
+                 <h3>Свечи ритуальные белые. В упаковке 15 штук</h3>
+                <h4>&nbsp;</h4>
+                <h4>&nbsp;</h4>
+                <h4>С экстрактом розы и размарина.</h4>
+                <p>&nbsp;</p>
+                <h4>Используйте эти ритуальные свечи для создания атмосферы на своих практиках:</h4>
+                <h4>Зажгите несколько свечей, используйте для массажа или добавьте в ванну.</h4>
+                <h3>&nbsp;</h3>
+                <h3>769₽</h3>
+
+                <div class="button-container">
+                    <button class="button" id="counterButton2"> + 0 - </button>
+                    <button class="button" id="addToCartButton2">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <div class="plashka2">
+        <div class="flex-plashka-container">
+            <img src="../img/6.jpg" alt="камни" class="image-inside">
+            <div class="text-column">
+                 <h3>Минералы для гаданий и проведения ритуалов</h3>
+                <h4>&nbsp;</h4>
+                <h4>&nbsp;</h4>
+                <h4>С экстрактом розы и размарина.</h4>
+                <p>&nbsp;</p>
+                <h4>Используйте эти Минералы для гаданий и проведения ритуалов для создания атмосферы на своих практиках:</h4>
+                <h3>&nbsp;</h3>
+                <h3>769₽</h3>
+
+            <!-- Кнопки -->
+            <div class="button-container">
+                <button class="button" id="counterButton6"> + 0 - </button>
+                <button class="button" id="addToCartButton6">Добавить в корзину</button>
+            	</div>
+ 			</div>
+        </div>
+    </div>
+</main>
+ 
+   <script>
+      document.addEventListener('DOMContentLoaded', () => {
+          let count1 = 0;
+          let count2 = 0;
+
+          const counterButton1 = document.getElementById('counterButton1');
+          const addToCartButton1 = document.getElementById('addToCartButton1');
+
+          const counterButton2 = document.getElementById('counterButton2');
+          const addToCartButton2 = document.getElementById('addToCartButton2');
+
+          counterButton1.addEventListener('click', () => {
+              count1++;
+              counterButton1.textContent = '+ ' + count1 + ' -';
+              toggleActive(counterButton1);
+          });
+
+          addToCartButton1.addEventListener('click', () => {
+              alert('Товар добавлен в корзину!');
+              toggleActive(addToCartButton1);
+          });
+
+          counterButton2.addEventListener('click', () => {
+              count2++;
+              counterButton2.textContent = '+ ' + count2 + ' -';
+              toggleActive(counterButton2);
+          });
+
+          addToCartButton2.addEventListener('click', () => {
+              alert('Товар добавлен в корзину!');
+              toggleActive(addToCartButton2);
+          });
+
+          function toggleActive(button) {
+              button.classList.toggle('active');
+              setTimeout(() => {
+                  button.classList.remove('active');
+              }, 300);
+          }
+      });
+   </script>
+
+
+
+<footer>
+       <div class="flex-footer-container">
+           <p>Наш телеграмм</p>
+       </div>
+   </footer>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+@charset "utf-8";
+/* CSS Document */
+      body {
+    margin: 0; 
+    padding: 0; 
+    background: #699ABA; 
+}
+
+nav {
+    background-color: #FFFFFF; 
+    height: 106px;
+    font-family: "Bahnschrift SemiBold", sans-serif;
+}
+
+.flex-nav-container {
+    display: grid; /* размещение навигации */
+    place-items: center; /* Центрирует по горизонтали и вертикали */
+    height: 100%; /* Занимает всю высоту родительского элемента */
+}
+
+nav ul {
+    list-style-type: none; 
+    padding: 0; 
+    margin: 0; 
+    display: grid; /* размещение списка */
+    grid-auto-flow: column; /* размещает элементы в строку */
+    gap: 30px; /* Промежуток между элементами списка */
+}
+
+nav ul li a {
+    text-decoration: none; /*штучки возле списка*/
+    color: #000; 
+    font-weight: bold;
+    font-size: 1.5rem; 
+}
+
+nav ul li a:hover {
+    color: #78C6F9; 
+}
+
+header {
+    text-align: center; 
+}
+
+h4 {
+	font-family:'BonaNova Regular'; 
+	font-size:1.2vw ; 
+	color:#000000 ;	
+}
+.container {
+            max-width: 600px;
+            margin: auto; 
+            padding: 20px;
+        }
+        .product {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            background-color: white;
+            border: 1px solid #ddd; 
+            padding: 10px; 
+            border-radius: 5px;
+        }
+        .product img {
+            width: 100px; 
+            height: auto;
+            margin-right: 15px;
+        }
+        .product-info {
+            flex-grow: 1;
+        }
+        .controls {
+            display: flex;
+            align-items: center;
+        }
+        .controls button, .pay-button {
+            background-color: #08324D; 
+            color: white; 
+            border: none; 
+            border-radius: 5px; 
+			padding: 10px 15px; 
+            cursor: pointer; 
+            transition: background-color 0.3s; 
+        }
+        .controls button:hover, .pay-button:hover {
+            background-color: #A7C6ED; 
+        }
+        footer {
+            background-color: #f8f9fa;
+            text-align: center;
+            padding: 10px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+        .total {
+            font-weight: bold;
+            margin-top: 20px;
+			color: #FFFFFF;
+        }
+footer {
+	        background-color:#FFFFFF;
+	        padding-top:20px;
+	        padding-bottom:20px; 
+			padding-left: 200px;
+	        font-family:"Bahnschrift SemiBold", sans-serif;
+	 		font-size :1.5rem ;   
+		    
+	    }
+
+	    .flex-footer-container {
+	        display:flex ;
+	       	padding-left: 200px;
+	        height:auto ; /* Высота автоматически подстраивается под содержимое */
+			
+	    }
